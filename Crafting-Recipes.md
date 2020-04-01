@@ -1,1 +1,3 @@
-[https://imgur.com/a/YynbaqS](Expandable Shrooms)
+Expandable Shrooms
+
+https://imgur.com/a/YynbaqS
