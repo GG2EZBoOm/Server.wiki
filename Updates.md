@@ -11,6 +11,7 @@
 * HOW TO CLAIM: https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands
 * HOT TO GET MORE POWER: https://github.com/Aquerr/EagleFactions/wiki/Power-System
 * Geschützte Chunks durch Factions werden über die Dynmap angezeigt
+* auf dem Boden herumliegende Items werden automatisch in kürzeren Abständen despawnt
 
 # Stuff
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
