@@ -3,8 +3,8 @@
 
 # Server:
 * Viele Funktionen hinzugefügt
-* Groups hinzugefügt
-* Rights hinzugefügt
+* Groups hinzugefügt -> Ingame Gruppenverwaltung möglich
+* Rights hinzugefügt -> Ingame Rechteverwaltung möglich
 * Home setzen möglich (Spawnpunkt zum Teleportieren) /sethome
 * teleportieren über gesetzte Warps über /warp (x)
 
