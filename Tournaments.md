@@ -1,0 +1,1 @@
+https://pixelmonmod.com/wiki/index.php?title=Tournaments
