@@ -7,7 +7,8 @@
 * Rights hinzugefügt -> Ingame Rechteverwaltung möglich
 * Home setzen möglich (Spawnpunkt zum Teleportieren) "/home set (x)"
 * teleportieren über gesetzte Warps über "/warp (x)" -> derzeit noch nicht möglich
-* Nations hinzugefügt "/faction help" "/f help" -> Faction kann gegründet werden um Chunks für sich zu claimen. Die maximale Anzahl der Chunks ergibt sich aus den Mitgliedern der Faction 
+* Nations hinzugefügt "/faction help" "/f help" -> Faction kann gegründet werden um Chunks für sich zu claimen. Die maximale Anzahl der Chunks ergibt sich aus den Mitgliedern der Faction
+* HOW TO CLAIM: https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands
 
 # Stuff
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
