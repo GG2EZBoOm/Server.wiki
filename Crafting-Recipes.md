@@ -1,2 +1,1 @@
-![Expandable Shrooms]
-![](https://imgur.com/a/YynbaqS)
+[https://imgur.com/a/YynbaqS](Expandable Shrooms)
