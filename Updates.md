@@ -9,6 +9,7 @@
 * teleportieren über gesetzte Warps über "/warp (x)" -> derzeit noch nicht möglich
 * Nations hinzugefügt "/faction help" "/f help" -> Faction kann gegründet werden um Chunks für sich zu claimen. Die maximale Anzahl der Chunks ergibt sich aus den Mitgliedern der Faction
 * HOW TO CLAIM: https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands
+* HOT TO GET MORE POWER: https://github.com/Aquerr/EagleFactions/wiki/Power-System
 
 # Stuff
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
