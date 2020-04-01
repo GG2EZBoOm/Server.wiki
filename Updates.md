@@ -5,8 +5,9 @@
 * Viele Funktionen hinzugefügt
 * Groups hinzugefügt -> Ingame Gruppenverwaltung möglich
 * Rights hinzugefügt -> Ingame Rechteverwaltung möglich
-* Home setzen möglich (Spawnpunkt zum Teleportieren) /sethome
-* teleportieren über gesetzte Warps über /warp (x)
+* Home setzen möglich (Spawnpunkt zum Teleportieren) "/home set (x)"
+* teleportieren über gesetzte Warps über "/warp (x)" -> derzeit noch nicht möglich
+* Nations hinzugefügt "/nation help" -> Minister können durch President ernannt werden, welche Baugrund der an Mitglieder der Nation verkaufen können. Das gekaufte Grundstück ist vor anderen Spielern Nationen können geschützt. 
 
 # Stuff
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
