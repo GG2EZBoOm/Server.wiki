@@ -25,3 +25,4 @@
 * Einschmelzfunktion für Items
 * https://pixelmonmod.com/wiki/index.php?title=Pixelmon_TCG implementieren?
 * Improvable Skills fixen
+* Hunt Rewards anpassen -> nerf
