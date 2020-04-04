@@ -33,6 +33,17 @@
 ## Dynmap
 * Render Intervall auf 5 Minuten/Tile
 * Kein rendern mehr des Nethers (doens´t seems to work)
+## PokeHunt
+* PokeBalls Min. 10 Max. 15 -> Min. 6 Max. 20
+* RareCandy Min. 10 Max. 15 -> Min. 1 Max. 15
+* iv-multiplier 1.1 (+10%) -> 1.15 (+15%) /// How much should common wrong-natured Pokémon IVs be increased
+* rare-correct-iv-multiplier 1.3 (+30%) -> 1.4 (+40%)
+* rare-balls-min 20 -> 2
+* rare-rarecandy-min 20 -> 2
+* uncommon-rarecandy-max 20 -> 10
+* uncommon-rarecandy-min 10 -> 1
+* llow-legendaries fals -> ture
+
 
 # To Do
 * Discord Bot mit Server Link
