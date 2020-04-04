@@ -30,6 +30,8 @@
 * Boxes/Player 30 -> 45
 * SystemTimeSyncInterval 30 -> 300
 * despawnOnFleeOrLoss=true
+## Dynmap
+* Render Intervall auf 5 Minuten/Tile
 
 # To Do
 * Discord Bot mit Server Link
