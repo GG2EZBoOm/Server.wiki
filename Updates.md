@@ -23,7 +23,6 @@
 # Configs
 ## Pixelmon
 * Maximale Level 100 -> 200
-* Player vs. Player gibt jetzt 2x XP
 * ServerTime = IngameTime
 * better Spawner Config enabled
 * Ticks/breed 18000 -> 12000
