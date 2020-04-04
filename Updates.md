@@ -42,6 +42,12 @@
 * uncommon-rarecandy-max 20 -> 10
 * uncommon-rarecandy-min 10 -> 1
 * llow-legendaries fals -> true
+## Factions
+* protect-from-mob-grief false -> true
+* decrement 1.0 -> 0.5 'How much power will be removed on player death´
+* max-power 10.0 -> 35.0
+
+
 
 
 # To Do
