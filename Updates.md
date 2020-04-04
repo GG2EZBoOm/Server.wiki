@@ -20,6 +20,18 @@
 * Rustles sollten jetzt verfügbar sein(?!) https://pixelmonmod.com/wiki/index.php?title=Rustles
 * https://www.curseforge.com/minecraft/mc-mods/expandable-inventory/files hinzugefügt, bitte 1.4.0 selbst downloaden und dem Modpack hinzufügen (downloaden, entpacken, copy, paste)
 
+# Configs
+## Pixelmon
+* Maximale Level 100 -> 200
+* Player vs. Player gibt jetzt 2x XP
+* ServerTime = IngameTime
+* better Spawner Config enabled
+* Ticks/breed 18000 -> 12000
+* Berrys wachsen jetzt auch wenn kein Spieler online ist
+* Boxes/Player 30 -> 45
+* SystemTimeSyncInterval 30 -> 300
+* despawnOnFleeOrLoss=true
+
 # To Do
 * Discord Bot mit Server Link
 * Einschmelzfunktion für Items
