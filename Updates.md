@@ -17,7 +17,6 @@
 # Stuff
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
 * Pixelhunt hinzugefügt -> Aufträge zum Sammeln und finden von Pixelmon
-* Rustles sollten jetzt verfügbar sein(?!) https://pixelmonmod.com/wiki/index.php?title=Rustles
 * https://www.curseforge.com/minecraft/mc-mods/expandable-inventory/files hinzugefügt, bitte 1.4.0 selbst downloaden und dem Modpack hinzufügen (downloaden, entpacken, copy, paste)
 
 # Configs
