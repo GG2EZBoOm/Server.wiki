@@ -32,7 +32,7 @@
 * despawnOnFleeOrLoss=true
 ## Dynmap
 * Render Intervall auf 5 Minuten/Tile
-* Kein rendern mehr des Nethers
+* Kein rendern mehr des Nethers (doens´t seems to work)
 
 # To Do
 * Discord Bot mit Server Link
