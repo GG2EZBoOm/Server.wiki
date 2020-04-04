@@ -42,7 +42,7 @@
 * rare-rarecandy-min 20 -> 2
 * uncommon-rarecandy-max 20 -> 10
 * uncommon-rarecandy-min 10 -> 1
-* llow-legendaries fals -> ture
+* llow-legendaries fals -> true
 
 
 # To Do
