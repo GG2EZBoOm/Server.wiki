@@ -18,6 +18,9 @@
 * Tournaments hinzugefügt https://pixelmonmod.com/wiki/index.php?title=Tournaments
 * Pixelhunt hinzugefügt -> Aufträge zum Sammeln und finden von Pixelmon
 * https://www.curseforge.com/minecraft/mc-mods/expandable-inventory/files hinzugefügt, bitte 1.4.0 selbst downloaden und dem Modpack hinzufügen (downloaden, entpacken, copy, paste)
+* Ice&Fire hinzugefügt -> self download https://media.forgecdn.net/files/2874/453/iceandfire-1.8.4.jar
+* Avatar hinzugefügt -> self download https://media.forgecdn.net/files/2728/320/avatarmod-1.5.17-alpha.jar
+
 
 # Configs
 ## Pixelmon
